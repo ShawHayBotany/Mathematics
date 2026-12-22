@@ -1,1 +1,1 @@
-Here, I seek to complete my knowledge of mathematics. My current passion project is solving elementary problems in number theory, linear algebra, and other topics. My major interest lies in differential geometry, variational principle, commutative ring theory, and algebraic number theory.
+This is where my Python codes live!
